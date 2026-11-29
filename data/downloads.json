@@ -1,8 +1,8 @@
 {
   "curseforge": {
     "author": "kltyton",
-    "updatedAt": "2026-11-28",
-    "total": 6559259,
+    "updatedAt": "2026-11-29",
+    "total": 6572994,
     "projects": [
       {
         "id": 1015565,
@@ -19,115 +19,115 @@
       {
         "id": 1147454,
         "title": "Stardew Fishing Fabric",
-        "downloads": 102407,
+        "downloads": 102475,
         "source": "https://api.cfwidget.com/1147454"
       },
       {
         "id": 1151978,
         "title": "Polymorphic Tom's Simple Storag",
-        "downloads": 2591140,
+        "downloads": 2595992,
         "source": "https://api.cfwidget.com/1151978"
       },
       {
         "id": 1152132,
         "title": "Polymorphic Traveler's Backpack",
-        "downloads": 78660,
+        "downloads": 78664,
         "source": "https://api.cfwidget.com/1152132"
       },
       {
         "id": 1267398,
         "title": "Create: Aether Industry",
-        "downloads": 76424,
+        "downloads": 76484,
         "source": "https://api.cfwidget.com/1267398"
       },
       {
         "id": 1327535,
         "title": "Only One Item",
-        "downloads": 88285,
+        "downloads": 88533,
         "source": "https://api.cfwidget.com/1327535"
       },
       {
         "id": 1329174,
         "title": "Clean Connected Glass(DiagonalWindows Patch)",
-        "downloads": 4763,
+        "downloads": 4771,
         "source": "https://api.cfwidget.com/1329174"
       },
       {
         "id": 1362297,
         "title": "CosmeticArmorCompatibility",
-        "downloads": 76080,
+        "downloads": 76340,
         "source": "https://api.cfwidget.com/1362297"
       },
       {
         "id": 1388941,
         "title": "LightSpeedRe - Launch optimizations",
-        "downloads": 3516722,
+        "downloads": 3524522,
         "source": "https://api.cfwidget.com/1388941"
       },
       {
         "id": 1586891,
         "title": "Player Animation Library More Rotation",
-        "downloads": 13431,
+        "downloads": 13635,
         "source": "https://api.cfwidget.com/1586891"
       },
       {
         "id": 1607072,
         "title": "Visual Creative Tab Editor",
-        "downloads": 2100,
+        "downloads": 2113,
         "source": "https://api.cfwidget.com/1607072"
       },
       {
         "id": 1640105,
         "title": "Auto Seam Blend",
-        "downloads": 1660,
+        "downloads": 1661,
         "source": "https://api.cfwidget.com/1640105"
       },
       {
         "id": 1666056,
         "title": "Darwin Soldier",
-        "downloads": 454,
+        "downloads": 459,
         "source": "https://api.cfwidget.com/1666056"
       },
       {
         "id": 1698729,
         "title": "BoneHitboxLib",
-        "downloads": 662,
+        "downloads": 678,
         "source": "https://api.cfwidget.com/1698729"
       },
       {
         "id": 1711611,
         "title": "Tick Weave",
-        "downloads": 2840,
+        "downloads": 2901,
         "source": "https://api.cfwidget.com/1711611"
       },
       {
         "id": 1729620,
         "title": "EarthView",
-        "downloads": 1206,
+        "downloads": 1222,
         "source": "https://api.cfwidget.com/1729620"
       },
       {
         "id": 1753629,
         "title": "Command Translation",
-        "downloads": 1376,
+        "downloads": 1384,
         "source": "https://api.cfwidget.com/1753629"
       },
       {
         "id": 1778240,
         "title": "Companion Call",
-        "downloads": 59,
+        "downloads": 80,
         "source": "https://api.cfwidget.com/1778240"
       },
       {
         "id": 1783288,
         "title": "Kltyton Bedrock Runtime",
-        "downloads": 456,
+        "downloads": 457,
         "source": "https://api.cfwidget.com/1783288"
       },
       {
         "id": 1829878,
         "title": "LumenFX",
-        "downloads": 268,
+        "downloads": 357,
         "source": "https://api.cfwidget.com/1829878"
       }
     ]
@@ -135,25 +135,25 @@
   "modrinth": {
     "author": "kltyton",
     "userId": "5xXPNMJb",
-    "updatedAt": "2026-11-28",
-    "total": 4985397,
+    "updatedAt": "2026-11-29",
+    "total": 4997425,
     "projects": [
       {
         "id": "1UjQ96Vt",
         "title": "CosmeticArmorCompatibility",
-        "downloads": 260154,
+        "downloads": 260889,
         "source": "https://api.modrinth.com/v2/project/1UjQ96Vt"
       },
       {
         "id": "9wJhd9x6",
         "title": "Stardew Fishing Fabric",
-        "downloads": 38578,
+        "downloads": 38698,
         "source": "https://api.modrinth.com/v2/project/9wJhd9x6"
       },
       {
         "id": "btzikw7u",
         "title": "Clean Connected Glass(DiagonalWindows Patch)",
-        "downloads": 3028,
+        "downloads": 3038,
         "source": "https://api.modrinth.com/v2/project/btzikw7u"
       },
       {
@@ -165,7 +165,7 @@
       {
         "id": "EFiuYtsc",
         "title": "Only One Item",
-        "downloads": 890416,
+        "downloads": 891369,
         "source": "https://api.modrinth.com/v2/project/EFiuYtsc"
       },
       {
@@ -177,37 +177,37 @@
       {
         "id": "kdPyFGUG",
         "title": "Eugene's Whistle & Spur",
-        "downloads": 157829,
+        "downloads": 157876,
         "source": "https://api.modrinth.com/v2/project/kdPyFGUG"
       },
       {
         "id": "lgaejLU2",
         "title": "Polymorphic Tom's Simple Storag",
-        "downloads": 1963275,
+        "downloads": 1965487,
         "source": "https://api.modrinth.com/v2/project/lgaejLU2"
       },
       {
         "id": "niZHUKxZ",
         "title": "LightSpeedRe",
-        "downloads": 1654399,
+        "downloads": 1662186,
         "source": "https://api.modrinth.com/v2/project/niZHUKxZ"
       },
       {
         "id": "T7RS2PHh",
         "title": "Polymorphic Traveler's Backpack",
-        "downloads": 5915,
+        "downloads": 5919,
         "source": "https://api.modrinth.com/v2/project/T7RS2PHh"
       },
       {
         "id": "wPBs7ljG",
         "title": "Player Animation Library More Rotation",
-        "downloads": 8517,
+        "downloads": 8661,
         "source": "https://api.modrinth.com/v2/project/wPBs7ljG"
       },
       {
         "id": "wyfx33ZJ",
         "title": "Visual Creative Tab Editor",
-        "downloads": 2114,
+        "downloads": 2130,
         "source": "https://api.modrinth.com/v2/project/wyfx33ZJ"
       }
     ]
