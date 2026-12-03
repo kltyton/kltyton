@@ -1,8 +1,8 @@
 {
   "curseforge": {
     "author": "kltyton",
-    "updatedAt": "2026-12-01",
-    "total": 6598341,
+    "updatedAt": "2026-12-03",
+    "total": 6604282,
     "projects": [
       {
         "id": 1015565,
@@ -61,13 +61,13 @@
       {
         "id": 1388941,
         "title": "LightSpeedRe - Launch optimizations",
-        "downloads": 3537496,
+        "downloads": 3543330,
         "source": "https://api.cfwidget.com/1388941"
       },
       {
         "id": 1586891,
         "title": "Player Animation Library More Rotation",
-        "downloads": 14084,
+        "downloads": 14191,
         "source": "https://api.cfwidget.com/1586891"
       },
       {
@@ -147,79 +147,79 @@
   "modrinth": {
     "author": "kltyton",
     "userId": "5xXPNMJb",
-    "updatedAt": "2026-12-01",
-    "total": 5015139,
+    "updatedAt": "2026-12-03",
+    "total": 5021283,
     "projects": [
       {
         "id": "1UjQ96Vt",
         "title": "CosmeticArmorCompatibility",
-        "downloads": 262146,
+        "downloads": 262563,
         "source": "https://api.modrinth.com/v2/project/1UjQ96Vt"
       },
       {
         "id": "9wJhd9x6",
         "title": "Stardew Fishing Fabric",
-        "downloads": 38934,
+        "downloads": 39031,
         "source": "https://api.modrinth.com/v2/project/9wJhd9x6"
       },
       {
         "id": "btzikw7u",
         "title": "Clean Connected Glass(DiagonalWindows Patch)",
-        "downloads": 3046,
+        "downloads": 3054,
         "source": "https://api.modrinth.com/v2/project/btzikw7u"
       },
       {
         "id": "eE6ekVVn",
         "title": "EntitySpawnEgg",
-        "downloads": 831,
+        "downloads": 832,
         "source": "https://api.modrinth.com/v2/project/eE6ekVVn"
       },
       {
         "id": "EFiuYtsc",
         "title": "Only One Item",
-        "downloads": 892926,
+        "downloads": 893467,
         "source": "https://api.modrinth.com/v2/project/EFiuYtsc"
       },
       {
         "id": "ITLuiTBJ",
         "title": "Push Forward",
-        "downloads": 349,
+        "downloads": 350,
         "source": "https://api.modrinth.com/v2/project/ITLuiTBJ"
       },
       {
         "id": "kdPyFGUG",
         "title": "Eugene's Whistle & Spur",
-        "downloads": 158000,
+        "downloads": 158031,
         "source": "https://api.modrinth.com/v2/project/kdPyFGUG"
       },
       {
         "id": "lgaejLU2",
         "title": "Polymorphic Tom's Simple Storag",
-        "downloads": 1969748,
+        "downloads": 1971268,
         "source": "https://api.modrinth.com/v2/project/lgaejLU2"
       },
       {
         "id": "niZHUKxZ",
         "title": "LightSpeedRe",
-        "downloads": 1672071,
+        "downloads": 1675469,
         "source": "https://api.modrinth.com/v2/project/niZHUKxZ"
       },
       {
         "id": "T7RS2PHh",
         "title": "Polymorphic Traveler's Backpack",
-        "downloads": 5924,
+        "downloads": 5925,
         "source": "https://api.modrinth.com/v2/project/T7RS2PHh"
       },
       {
         "id": "wPBs7ljG",
         "title": "Player Animation Library More Rotation",
-        "downloads": 8987,
+        "downloads": 9100,
         "source": "https://api.modrinth.com/v2/project/wPBs7ljG"
       },
       {
         "id": "wyfx33ZJ",
         "title": "Visual Creative Tab Editor",
-        "downloads": 2177,
+        "downloads": 2193,
         "source": "https://api.modrinth.com/v2/project/wyfx33ZJ"
       }
     ]
