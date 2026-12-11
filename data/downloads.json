@@ -1,8 +1,8 @@
 {
   "curseforge": {
     "author": "kltyton",
-    "updatedAt": "2026-12-10",
-    "total": 6687530,
+    "updatedAt": "2026-12-11",
+    "total": 6698050,
     "projects": [
       {
         "id": 1015565,
@@ -13,73 +13,73 @@
       {
         "id": 1131145,
         "title": "EntitySpawnEgg",
-        "downloads": 149,
+        "downloads": 150,
         "source": "https://api.cfwidget.com/1131145"
       },
       {
         "id": 1147454,
         "title": "Stardew Fishing Fabric",
-        "downloads": 103366,
+        "downloads": 103444,
         "source": "https://api.cfwidget.com/1147454"
       },
       {
         "id": 1151978,
         "title": "Polymorphic Tom's Simple Storag",
-        "downloads": 2637385,
+        "downloads": 2641004,
         "source": "https://api.cfwidget.com/1151978"
       },
       {
         "id": 1152132,
         "title": "Polymorphic Traveler's Backpack",
-        "downloads": 78767,
+        "downloads": 78783,
         "source": "https://api.cfwidget.com/1152132"
       },
       {
         "id": 1267398,
         "title": "Create: Aether Industry",
-        "downloads": 76788,
+        "downloads": 76805,
         "source": "https://api.cfwidget.com/1267398"
       },
       {
         "id": 1327535,
         "title": "Only One Item",
-        "downloads": 90344,
+        "downloads": 90503,
         "source": "https://api.cfwidget.com/1327535"
       },
       {
         "id": 1329174,
         "title": "Clean Connected Glass(DiagonalWindows Patch)",
-        "downloads": 4873,
+        "downloads": 4895,
         "source": "https://api.cfwidget.com/1329174"
       },
       {
         "id": 1362297,
         "title": "CosmeticArmorCompatibility",
-        "downloads": 78303,
+        "downloads": 78473,
         "source": "https://api.cfwidget.com/1362297"
       },
       {
         "id": 1388941,
         "title": "LightSpeedRe - Launch optimizations",
-        "downloads": 3587235,
+        "downloads": 3593335,
         "source": "https://api.cfwidget.com/1388941"
       },
       {
         "id": 1586891,
         "title": "Player Animation Library More Rotation",
-        "downloads": 15667,
+        "downloads": 15813,
         "source": "https://api.cfwidget.com/1586891"
       },
       {
         "id": 1607072,
         "title": "Visual Creative Tab Editor",
-        "downloads": 2191,
+        "downloads": 2198,
         "source": "https://api.cfwidget.com/1607072"
       },
       {
         "id": 1640105,
         "title": "Auto Seam Blend",
-        "downloads": 1765,
+        "downloads": 1771,
         "source": "https://api.cfwidget.com/1640105"
       },
       {
@@ -91,25 +91,25 @@
       {
         "id": 1698729,
         "title": "BoneHitboxLib",
-        "downloads": 807,
+        "downloads": 822,
         "source": "https://api.cfwidget.com/1698729"
       },
       {
         "id": 1711611,
         "title": "Tick Weave",
-        "downloads": 3166,
+        "downloads": 3194,
         "source": "https://api.cfwidget.com/1711611"
       },
       {
         "id": 1729620,
         "title": "EarthView",
-        "downloads": 1392,
+        "downloads": 1445,
         "source": "https://api.cfwidget.com/1729620"
       },
       {
         "id": 1753629,
         "title": "Command Translation",
-        "downloads": 1521,
+        "downloads": 1526,
         "source": "https://api.cfwidget.com/1753629"
       },
       {
@@ -127,19 +127,19 @@
       {
         "id": 1828503,
         "title": "AnimCue",
-        "downloads": 1142,
+        "downloads": 1163,
         "source": "https://api.cfwidget.com/1828503"
       },
       {
         "id": 1829858,
         "title": "Superb Warfare: Boarding",
-        "downloads": 468,
+        "downloads": 495,
         "source": "https://api.cfwidget.com/1829858"
       },
       {
         "id": 1829878,
         "title": "LumenFX",
-        "downloads": 804,
+        "downloads": 834,
         "source": "https://api.cfwidget.com/1829878"
       }
     ]
@@ -147,37 +147,37 @@
   "modrinth": {
     "author": "kltyton",
     "userId": "5xXPNMJb",
-    "updatedAt": "2026-12-10",
-    "total": 5086681,
+    "updatedAt": "2026-12-11",
+    "total": 5093830,
     "projects": [
       {
         "id": "1UjQ96Vt",
         "title": "CosmeticArmorCompatibility",
-        "downloads": 266637,
+        "downloads": 267212,
         "source": "https://api.modrinth.com/v2/project/1UjQ96Vt"
       },
       {
         "id": "9wJhd9x6",
         "title": "Stardew Fishing Fabric",
-        "downloads": 39986,
+        "downloads": 40109,
         "source": "https://api.modrinth.com/v2/project/9wJhd9x6"
       },
       {
         "id": "btzikw7u",
         "title": "Clean Connected Glass(DiagonalWindows Patch)",
-        "downloads": 3085,
+        "downloads": 3087,
         "source": "https://api.modrinth.com/v2/project/btzikw7u"
       },
       {
         "id": "eE6ekVVn",
         "title": "EntitySpawnEgg",
-        "downloads": 835,
+        "downloads": 836,
         "source": "https://api.modrinth.com/v2/project/eE6ekVVn"
       },
       {
         "id": "EFiuYtsc",
         "title": "Only One Item",
-        "downloads": 898883,
+        "downloads": 899605,
         "source": "https://api.modrinth.com/v2/project/EFiuYtsc"
       },
       {
@@ -189,37 +189,37 @@
       {
         "id": "kdPyFGUG",
         "title": "Eugene's Whistle & Spur",
-        "downloads": 158286,
+        "downloads": 158329,
         "source": "https://api.modrinth.com/v2/project/kdPyFGUG"
       },
       {
         "id": "lgaejLU2",
         "title": "Polymorphic Tom's Simple Storag",
-        "downloads": 1985282,
+        "downloads": 1987262,
         "source": "https://api.modrinth.com/v2/project/lgaejLU2"
       },
       {
         "id": "niZHUKxZ",
         "title": "LightSpeedRe",
-        "downloads": 1714570,
+        "downloads": 1718103,
         "source": "https://api.modrinth.com/v2/project/niZHUKxZ"
       },
       {
         "id": "T7RS2PHh",
         "title": "Polymorphic Traveler's Backpack",
-        "downloads": 5940,
+        "downloads": 5943,
         "source": "https://api.modrinth.com/v2/project/T7RS2PHh"
       },
       {
         "id": "wPBs7ljG",
         "title": "Player Animation Library More Rotation",
-        "downloads": 10408,
+        "downloads": 10541,
         "source": "https://api.modrinth.com/v2/project/wPBs7ljG"
       },
       {
         "id": "wyfx33ZJ",
         "title": "Visual Creative Tab Editor",
-        "downloads": 2414,
+        "downloads": 2448,
         "source": "https://api.modrinth.com/v2/project/wyfx33ZJ"
       }
     ]
